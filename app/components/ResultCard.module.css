@@ -1,0 +1,156 @@
+.card {
+    padding: var(--space-8);
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    backdrop-filter: blur(20px);
+    text-align: center;
+}
+
+.successIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: var(--space-4);
+    border-radius: 50%;
+    background: rgba(16, 185, 129, 0.15);
+}
+
+.successIcon svg {
+    width: 36px;
+    height: 36px;
+    color: var(--success);
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--space-2);
+}
+
+.description {
+    font-size: 0.938rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-6);
+}
+
+.fileCard {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    margin-bottom: var(--space-6);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+}
+
+.fileIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: var(--radius-sm);
+    background: rgba(59, 130, 246, 0.15);
+}
+
+.fileIcon svg {
+    width: 22px;
+    height: 22px;
+    color: var(--accent-primary);
+}
+
+.fileInfo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-width: 0;
+}
+
+.fileName {
+    font-size: 0.938rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.formatBadge {
+    padding: 2px 8px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--accent-primary);
+    background: rgba(59, 130, 246, 0.15);
+    border-radius: var(--radius-sm);
+    flex-shrink: 0;
+}
+
+.actions {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.downloadBtn {
+    flex: 1;
+}
+
+.anotherBtn {
+    flex-shrink: 0;
+}
+
+.aiSection {
+    margin-top: var(--space-6);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--border-subtle);
+}
+
+.aiButton {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-5);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: transparent;
+    border: 1px dashed var(--border-default);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.aiButton:hover {
+    color: var(--text-primary);
+    background: var(--bg-glass);
+    border-color: var(--border-hover);
+    border-style: solid;
+}
+
+.sparkle {
+    font-size: 1rem;
+}
+
+/* Mobile adjustments */
+@media (max-width: 640px) {
+    .card {
+        padding: var(--space-6);
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .anotherBtn {
+        width: 100%;
+    }
+
+    .fileName {
+        max-width: 160px;
+    }
+}
